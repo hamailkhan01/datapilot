@@ -4,7 +4,7 @@ Most managers can't write SQL, and the data team has a queue. So simple question
 
 It is built the way companies deploy these agents safely: a **semantic layer** of agreed business measures, a **read-only SQL guard**, queries run on a **throwaway copy** of the data, and an answer writer that **can't invent numbers**.
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://datapilot-xi.vercel.app
 
 ![Asking the restaurant database which dishes made the most revenue](docs/screenshots/answer.png)
 
